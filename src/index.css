@@ -1,0 +1,199 @@
+
+@import "tailwindcss";
+
+/* ===== GLOBAL DEFAULTS ===== */
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ===== LIGHT MODE OVERRIDES ===== */
+.light {
+  --bg-primary: #f9fafb;
+  --bg-secondary: #ffffff;
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+}
+
+.light .bg-gray-950 {
+  background-color: #f9fafb !important;
+}
+
+.light .bg-gray-900 {
+  background-color: #ffffff !important;
+}
+
+.light .bg-gray-900\/80 {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.light .bg-gray-900\/50 {
+  background-color: rgba(243, 244, 246, 0.8) !important;
+}
+
+.light .bg-gray-800\/50,
+.light .bg-gray-800\/60 {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-color: rgba(229, 231, 235, 0.8) !important;
+}
+
+.light .bg-gray-800 {
+  background-color: #f3f4f6 !important;
+}
+
+.light .bg-gray-800\/80 {
+  background-color: rgba(243, 244, 246, 0.9) !important;
+}
+
+.light .text-white {
+  color: #111827 !important;
+}
+
+.light .text-gray-300 {
+  color: #4b5563 !important;
+}
+
+.light .text-gray-400 {
+  color: #6b7280 !important;
+}
+
+.light .text-gray-500 {
+  color: #9ca3af !important;
+}
+
+.light .text-gray-600 {
+  color: #6b7280 !important;
+}
+
+.light .border-gray-700\/50,
+.light .border-gray-700 {
+  border-color: rgba(229, 231, 235, 0.8) !important;
+}
+
+.light .border-gray-800 {
+  border-color: #e5e7eb !important;
+}
+
+.light .border-y.border-gray-800 {
+  border-color: #e5e7eb !important;
+}
+
+.light .hover\:bg-gray-800:hover {
+  background-color: #e5e7eb !important;
+}
+
+.light .placeholder-gray-500::placeholder {
+  color: #9ca3af !important;
+}
+
+/* Light mode specific for cards and interactive elements */
+.light .hover\:border-purple-500\/50:hover {
+  border-color: rgba(168, 85, 247, 0.3) !important;
+}
+
+.light .hover\:shadow-\[0_0_30px_rgba\(168\,85\,247\,0\.15\)\]:hover {
+  box-shadow: 0 4px 20px rgba(168, 85, 247, 0.1) !important;
+}
+
+/* Light mode gradient sections */
+.light .from-purple-900\/30 {
+  --tw-gradient-from: rgba(168, 85, 247, 0.08) !important;
+}
+
+.light .to-blue-900\/30 {
+  --tw-gradient-to: rgba(59, 130, 246, 0.08) !important;
+}
+
+.light .from-purple-900\/20 {
+  --tw-gradient-from: rgba(168, 85, 247, 0.06) !important;
+}
+
+.light .from-purple-600\/20 {
+  --tw-gradient-from: rgba(168, 85, 247, 0.08) !important;
+}
+
+.light .from-blue-600\/20 {
+  --tw-gradient-from: rgba(59, 130, 246, 0.08) !important;
+}
+
+/* Footer light mode */
+.light footer {
+  background-color: #ffffff !important;
+  border-color: #e5e7eb !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a4a6a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6366f1;
+}
+
+.light ::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+
+.light ::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+}
+
+.light ::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* ===== Clerk Overrides ===== */
+.cl-userButtonAvatarBox {
+  width: 45px !important;
+  height: 45px !important;
+}
+
+.cl-avatarBox {
+  width: 45px !important;
+  height: 45px !important;
+}
+
+.cl-avatarImage {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+.cl-userButtonAvatarBox:hover {
+  box-shadow: 0 0 12px rgba(168, 85, 247, 0.8);
+  transition: box-shadow 0.2s ease;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent 25%, rgba(255,255,255,0.05) 50%, transparent 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
