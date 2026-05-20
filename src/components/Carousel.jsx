@@ -2,7 +2,7 @@
 
 
 import { useDispatch, useSelector } from "react-redux";
-import { nextSlide, prevSlide, goToSlide } from "../redux/carouselSlice";
+import { nextSlide, prevSlide, goToSlide } from "../redux/CarouselSlice";
 import { useEffect } from "react";
 
 const Carousel = () => {
